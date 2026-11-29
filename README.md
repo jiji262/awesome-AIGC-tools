@@ -634,6 +634,8 @@ DAN越狱提示成功例图：
 * [🌟 ChatGPT-Awesomes-Collection 🌟](https://github.com/yzfly/chatgpt-awesomes-collection)
 
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)：MIT 开源 AI 白板课程回放与结构化绘图协议参考实现，提供维护者发布的模型评测和公开课例；生成新课程需自备模型 API Key，不是托管实时教学服务。
 ## 类 ChatGPT 开源模型
 
 OpenAI 的 ChatGPT 大型语言模型（LLM）并未开源，这部分收录一些深度学习开源的 LLM 供感兴趣的同学学习参考。

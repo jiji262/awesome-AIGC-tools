@@ -263,6 +263,8 @@ ChatGPT是由OpenAI开发的一种基于GPT-3.5架构的人工智能聊天机器
 [ChatGPT 用法和 APP](https://gpt3demo.com/)
 ![gpt3_demo](imgs/gpt3_demo.jpg)
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - 面向编码 Agent 的本地视频结构分析工具，支持 CLI、MCP 与可编辑 VFML 项目导出；生成模型后端尚未完整集成。
 ## ChatGPT 工具
 
 ### ChatGPT 学习英语

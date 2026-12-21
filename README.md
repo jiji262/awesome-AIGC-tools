@@ -263,6 +263,8 @@ ChatGPT是由OpenAI开发的一种基于GPT-3.5架构的人工智能聊天机器
 [ChatGPT 用法和 APP](https://gpt3demo.com/)
 ![gpt3_demo](imgs/gpt3_demo.jpg)
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - 开源导师 Skill 与学习路径应用，提供来源引用、权限确认与可复跑行为评测；新资料生成需模型 API Key。
 ## ChatGPT 工具
 
 ### ChatGPT 学习英语

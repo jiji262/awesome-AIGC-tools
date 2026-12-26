@@ -637,3 +637,5 @@
 
 
 
+
+ **NeuLume OCR**                              | Developer Tools        | https://ocr.neulume.ai/en/                                            | Hardcoded video subtitle extraction (SRT/WebVTT export, timestamp text search) and batch image/screenshot OCR (up to 1,000 files to JSONL/XLSX). Web App, Batch OCR API v1, local stdio MCP (uvx neulume-ocr-mcp, 11 tools; https://github.com/neulume/neulume-ocr-mcp) and 7 Agent Skills. | 硬字幕视频字幕提取（SRT/WebVTT 导出、时间戳文本搜索）与批量图片/截图 OCR（最多 1,000 个文件，导出 JSONL/XLSX）。提供 Web 应用、Batch OCR API v1、本地 stdio MCP（uvx neulume-ocr-mcp，11 个工具）及 7 个 Agent Skills。

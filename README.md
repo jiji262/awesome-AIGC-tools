@@ -265,6 +265,9 @@ ChatGPT是由OpenAI开发的一种基于GPT-3.5架构的人工智能聊天机器
 
 ## ChatGPT 工具
 
+### [ChatGPT订阅计算器](https://oachong.com/tools/subscription-calculator/)
+免费中文计算器，无需注册：选 Plus/Pro 档位、时长和开通日期，算到期日、总价、月均与日均成本，并估算 Codex 点数需要多少，输入只在浏览器内计算。由欧安AI充值运营，页面另有付费开通入口，使用计算器不需购买。
+
 ### ChatGPT 学习英语
 
 直接使用 [speechgpt](https://speechgpt.app/) 或者使用下面 Chrome 插件
